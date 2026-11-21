@@ -12,11 +12,12 @@ export async function generateMetadata(): Promise<Metadata> {
   const { tr } = await getTr();
   return { title: tr("Enquiries") };
 }
+const AUDIENCE: Record<string, string> = { parent: N_("Parent"), school: N_("School"), student: N_("Student"), other: N_("Other"), partner: N_("Partnership") };
 const statuses = { new: N_("New"), in_progress: N_("In progress"), closed: N_("Closed") } as const;
 type Status = keyof typeof statuses;
 
 export default async function EnquiriesPage({ searchParams }: { searchParams: Promise<{ status?: string }> }) {
-  const { tr } = await getTr();
+  const { tr, msg } = await getTr();
   const user = await requirePermission("enquiries.view");
   const sp = await searchParams;
   const filter = (sp.status && sp.status in statuses ? sp.status : "new") as Status;
@@ -44,7 +45,7 @@ export default async function EnquiriesPage({ searchParams }: { searchParams: Pr
                   <p className="font-semibold text-navy-900">{e.subject}</p>
                   <p className="text-sm text-muted">
                     {e.name} · <a href={`mailto:${e.email}`} className="text-navy-600 hover:underline">{e.email}</a>
-                    {e.phone && <> · <a href={`tel:${e.phone}`} className="text-navy-600 hover:underline">{e.phone}</a></>} · <Pill tone="blue">{e.audience}</Pill>
+                    {e.phone && <> · <a href={`tel:${e.phone}`} className="text-navy-600 hover:underline">{e.phone}</a></>} · <Pill tone={e.audience === "partner" ? "amber" : "blue"}>{msg(AUDIENCE[e.audience] ?? e.audience)}</Pill>
                   </p>
                 </div>
                 <p className="text-sm text-muted"><DateTime value={e.createdAt} /></p>

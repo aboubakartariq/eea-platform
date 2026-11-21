@@ -12,7 +12,7 @@ export async function Footer() {
   const groups = [
     { title: f.competitions, links: [[t.nav.allCompetitions, "/competitions"], [t.nav.olympiads, "/olympiads"], [t.nav.extracurricular, "/activities"], [t.nav.results, "/results"], [f.verify, "/verify"]] },
     { title: f.participate, links: [[f.forSchools, "/schools"], [f.forStudents, "/students"], [f.resources, "/resources"], [f.register, "/register"]] },
-    { title: f.company, links: [[f.aboutUs, "/about"], [f.news, "/news"], [f.contact, "/contact"]] },
+    { title: f.company, links: [[f.aboutUs, "/about"], [f.partners, "/partners"], [f.news, "/news"], [f.contact, "/contact"]] },
     { title: f.policies, links: [[f.privacy, "/privacy"], [f.terms, "/terms"], [f.refunds, "/refunds"]] },
   ];
 

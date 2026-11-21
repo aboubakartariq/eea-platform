@@ -133,6 +133,8 @@ English, Arabic (right-to-left), Malay, Turkish, Japanese, Dutch, French and Rus
 - [ ] Text that staff type in (competition details, question text, news, custom certificate wording) stays in the language it was written in
 - [ ] Excel templates and exports stay in English, so imports keep working
 
+- [x] International partnership page (`/partners`) in all eight languages, with an enquiry form that lands in the admin inbox marked "Partnership", plus ready-made link-preview pictures (`public/og/partners-*.png`). Re-make the pictures with `python3 scripts/social_cards.py`
+
 How it works: public pages use the dictionaries in `src/i18n/dictionaries/`. Portals and admin use English text as the key (`tr("Sign in")`), with translations in `src/i18n/app/{portal,admin}.{lang}.json`; any text without a translation falls back to English.
 
 ## Run locally

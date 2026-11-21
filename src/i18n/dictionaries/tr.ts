@@ -20,6 +20,7 @@ const tr: Dictionary = {
     parentSignup: { title: "Veli hesabı oluştur", description: "Çocuğunuzu EEA yarışmalarına kaydedin ve sonuçlarını takip edin." },
     privacy: { title: "Gizlilik ve çocuk güvenliği" },
     terms: { title: "Katılım koşulları" },
+    partners: { title: "Uluslararası ortaklıklar", description: "EEA olimpiyatlarını ülkenizdeki öğrencilere ulaştırın. Ülke temsilcileri, yurt dışındaki okullar, eğitim kurumları ve sponsorlarla çalışıyoruz." },
     refunds: { title: "İade politikası" },
   },
 
@@ -62,6 +63,8 @@ const tr: Dictionary = {
     news: "Haberler",
     about: "Hakkımızda",
     contact: "İletişim",
+    partners: "Ortağımız olun",
+    partnersHint: "EEA'yı ülkenize getirin",
   },
 
   footer: {
@@ -82,6 +85,7 @@ const tr: Dictionary = {
     refunds: "İade politikası",
     verify: "Sertifika doğrula",
     rights: "Tüm hakları saklıdır.",
+    partners: "Uluslararası ortaklıklar",
   },
 
   home: {
@@ -360,6 +364,49 @@ const tr: Dictionary = {
     },
   },
 
+  partners: {
+    eyebrow: "Uluslararası ortaklıklar",
+    title: "EEA olimpiyatlarını ülkenize getirin.",
+    intro: "Her öğrencinin adil bir yarışma şansını hak ettiğine inanan ortaklar arıyoruz. Platformumuz şimdiden sekiz dilde, çevrimiçi ve kâğıt üzerinde çalışıyor.",
+    cta: "Ortak olun",
+    ctaSecondary: "Nasıl işlediğini görün",
+    ringLabel: "Platformumuzun konuştuğu sekiz dilde “Olimpiyat” kelimesi",
+    typesTitle: "Bizimle ortaklığın dört yolu",
+    typesIntro: "Size uyanı seçin ya da başka bir fikrinizi anlatın.",
+    types: [
+      { key: "country", title: "Ülke temsilcisi", text: "EEA olimpiyatlarını ülkenizde yürütün: okulları davet edin, sınav günlerini düzenleyin ve ödülleri verin.", points: ["EEA ile birlikte hazırlanan bir başlangıç planı", "Okullar EEA platformuna kaydolur", "Herkesin çevrimiçi doğrulayabildiği sertifikalar"] },
+      { key: "schools", title: "Yurt dışındaki okullar", text: "Öğrencilerinizi doğrudan kaydedin. Olimpiyatlara okulda veya evde çevrimiçi katılırlar.", points: ["Tüm sınıfları Excel'den kaydedin", "Dizüstü, masaüstü veya tablette çevrimiçi sınav", "Her öğrenciye sıralama ve sertifika"] },
+      { key: "organisations", title: "Eğitim kurumları", text: "Bir yarışmaya ortak ev sahipliği yapın, destek verin veya kendi alanınızda soru hazırlanmasına yardım edin.", points: ["İki kurumun adıyla ortak yarışmalar", "Her soru iki kişi tarafından onaylanır", "Paylaşılan sonuçlar ve raporlar"] },
+      { key: "sponsors", title: "Sponsorlar", text: "Madalya, ödül veya bir etkinliği destekleyin; çok çalışan öğrencilerin yanında olun.", points: ["Anlaşmaya göre ödüllerde adınız", "Ödül törenlerinde tanınırlık", "Öğrenmeye değer veren ailelere ve okullara ulaşın"] },
+    ],
+    platformTitle: "Platformumuzun şimdiden yaptıkları",
+    platformIntro: "Ortaklar, okullarımızın bugün kullandığı sistemin aynısını kullanır.",
+    platform: [{ title: "Sekiz dil", text: "Web sitesi, portallar ve sınav ekranı İngilizce, Arapça, Malayca, Türkçe, Japonca, Felemenkçe, Fransızca ve Rusça çalışır." }, { title: "Çevrimiçi ve kâğıt sınavlar", text: "Her cevabı kaydeden süreli çevrimiçi sınavlar veya dört farklı sıralamalı basılı kitapçık." }, { title: "Özenli bir soru bankası", text: "Her soru bir sınavda yer almadan önce ikinci bir kişi tarafından onaylanır." }, { title: "Adil sıralama", text: "Sınıfa göre önce puan, sonra doğruluk; yayımlanmadan önce ikinci bir kişi onaylar." }, { title: "Herkesin kontrol edebildiği sertifikalar", text: "Her sertifikada, gerçek olduğunu doğrulayan herkese açık bir sayfayı açan QR kod bulunur." }, { title: "Okullar için portal", text: "Okullar sınıf listelerini Excel'den yükler, öğrencileri kaydeder ve sınav giriş belgelerini yazdırır." }],
+    stepsTitle: "Ortaklık nasıl başlar",
+    steps: [{ title: "Talep gönderin", text: "Aşağıdaki formla kim olduğunuzu ve nerede çalıştığınızı bize anlatın." }, { title: "Tanışma görüşmesi", text: "Planlarınızı, öğrencilerinizi ve onlara uygun yarışmaları konuşuruz." }, { title: "Ayrıntılarda anlaşın", text: "Biçim, tarihler, ücretler ve sorumluluklar konusunda birlikte yazılı olarak anlaşırız." }, { title: "Başlangıç", text: "Okullarınızı platformda kurar ve ilk sınav gününde size destek oluruz." }],
+    formTitle: "Bize kurumunuzu anlatın",
+    formIntro: "Her talebi okur ve e-postayla yanıtlarız. Kendi dilinizde yazabilirsiniz.",
+    form: {
+      name: "Adınız",
+      organisation: "Kurum",
+      country: "Ülke",
+      type: "İlgilendiğim konu",
+      types: {"country": "Ülke temsilciliği", "schools": "Yurt dışındaki okullar", "organisations": "Eğitim kurumu", "sponsors": "Sponsorluk", "other": "Başka bir şey"},
+      email: "E-posta",
+      phone: "Telefon veya WhatsApp (isteğe bağlı)",
+      website: "Web sitesi (isteğe bağlı)",
+      message: "Bizimle nasıl çalışmak istersiniz?",
+      privacy: "Bilgilerinizi yalnızca bu talebi yanıtlamak için kullanırız. Ayrıntılar için",
+      privacyLink: "gizlilik politikamıza bakın",
+      send: "Talebi gönder",
+      sending: "Gönderiliyor…",
+      sentTitle: "İlginiz için teşekkür ederiz",
+      sent: "Ekibimiz verdiğiniz e-posta adresine yanıt verecek.",
+    },
+    faqTitle: "Ortakların sorduğu sorular",
+    faqs: [{ q: "Pakistan dışındaki öğrenciler bugün katılabilir mi?", a: "Evet. Her yerdeki okullar ve veliler çevrimiçi yarışmalara kayıt yaptırabilir; öğrenciler dizüstü, masaüstü veya tablette katılır." }, { q: "Sınavlar hangi dillerde?", a: "Sınav ekranı sekiz dilde çalışır. Soruların dili her yarışma için ayrıca kararlaştırılır." }, { q: "Ücretler ve ödemeler nasıl yürütülür?", a: "Ücretler, para birimi ve ödeme yöntemleri her ortakla ayrı kararlaştırılır. Platformda çevrimiçi ödeme hazırlanıyor." }, { q: "Ortakların kendi teknolojisine ihtiyacı var mı?", a: "Hayır. Ortaklar ve okulları EEA platformunu bir web tarayıcısında kullanır." }],
+  },
+
   register: {
     eyebrow: "Kayıt",
     title: "Nasıl katılmak istediğinizi seçin",
@@ -482,6 +529,11 @@ const tr: Dictionary = {
   },
 
   messages: {
+    "Enter your organisation's name.": "Kurumunuzun adını girin.",
+    "Enter your country.": "Ülkenizi girin.",
+    "Choose a type of partnership.": "Bir ortaklık türü seçin.",
+    "Enter a valid website address.": "Geçerli bir web sitesi adresi girin.",
+    "Tell us a little more (at least 20 characters).": "Biraz daha anlatın (en az 20 karakter).",
     "Please check the highlighted fields.": "Lütfen işaretli alanları kontrol edin.",
     "Please try again.": "Lütfen tekrar deneyin.",
     "Please confirm to continue.": "Devam etmek için lütfen onaylayın.",

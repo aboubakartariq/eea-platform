@@ -20,6 +20,7 @@ const ms: Dictionary = {
     parentSignup: { title: "Buat akaun ibu bapa", description: "Daftarkan anak anda dalam pertandingan EEA dan ikuti keputusannya." },
     privacy: { title: "Privasi dan keselamatan kanak-kanak" },
     terms: { title: "Syarat penyertaan" },
+    partners: { title: "Perkongsian antarabangsa", description: "Bawa olimpiad EEA kepada pelajar di negara anda. Kami bekerjasama dengan wakil negara, sekolah di luar negara, organisasi pendidikan dan penaja." },
     refunds: { title: "Polisi bayaran balik" },
   },
 
@@ -62,6 +63,8 @@ const ms: Dictionary = {
     news: "Berita",
     about: "Tentang",
     contact: "Hubungi",
+    partners: "Jadi rakan kongsi",
+    partnersHint: "Bawa EEA ke negara anda",
   },
 
   footer: {
@@ -82,6 +85,7 @@ const ms: Dictionary = {
     refunds: "Polisi bayaran balik",
     verify: "Sahkan sijil",
     rights: "Hak cipta terpelihara.",
+    partners: "Perkongsian antarabangsa",
   },
 
   home: {
@@ -360,6 +364,49 @@ const ms: Dictionary = {
     },
   },
 
+  partners: {
+    eyebrow: "Perkongsian antarabangsa",
+    title: "Bawa olimpiad EEA ke negara anda.",
+    intro: "Kami mencari rakan kongsi yang percaya setiap pelajar berhak mendapat peluang adil untuk bersaing. Platform kami sudah berfungsi dalam lapan bahasa, dalam talian dan atas kertas.",
+    cta: "Jadi rakan kongsi",
+    ctaSecondary: "Lihat cara ia berfungsi",
+    ringLabel: "Perkataan “Olimpiad” dalam lapan bahasa platform kami",
+    typesTitle: "Empat cara untuk bekerjasama dengan kami",
+    typesIntro: "Pilih yang sesuai dengan anda, atau kongsikan idea lain.",
+    types: [
+      { key: "country", title: "Wakil negara", text: "Anjurkan olimpiad EEA di negara anda: jemput sekolah, uruskan hari peperiksaan dan sampaikan anugerah.", points: ["Pelan pelancaran yang dipersetujui bersama EEA", "Sekolah mendaftar di platform EEA", "Sijil yang boleh disahkan sesiapa sahaja dalam talian"] },
+      { key: "schools", title: "Sekolah di luar negara", text: "Daftarkan pelajar anda secara terus. Mereka menduduki olimpiad dalam talian, di sekolah atau di rumah.", points: ["Daftar seluruh kelas dari Excel", "Peperiksaan dalam talian di komputer riba, komputer meja atau tablet", "Kedudukan dan sijil untuk setiap pelajar"] },
+      { key: "organisations", title: "Organisasi pendidikan", text: "Anjurkan bersama pertandingan, sokong pertandingan, atau bantu menyediakan soalan dalam bidang anda.", points: ["Pertandingan bersama atas nama kedua-dua pihak", "Setiap soalan diluluskan oleh dua orang", "Keputusan dan laporan dikongsi"] },
+      { key: "sponsors", title: "Penaja", text: "Biayai pingat, hadiah atau acara, dan sokong pelajar yang berusaha.", points: ["Nama anda pada hadiah, seperti dipersetujui", "Pengiktirafan di majlis anugerah", "Capai keluarga dan sekolah yang menghargai pembelajaran"] },
+    ],
+    platformTitle: "Apa yang sudah dilakukan platform kami",
+    platformIntro: "Rakan kongsi menggunakan sistem yang sama dengan sekolah kami hari ini.",
+    platform: [{ title: "Lapan bahasa", text: "Laman web, portal dan skrin peperiksaan berfungsi dalam bahasa Inggeris, Arab, Melayu, Turki, Jepun, Belanda, Perancis dan Rusia." }, { title: "Peperiksaan dalam talian dan kertas", text: "Peperiksaan dalam talian bermasa yang menyimpan setiap jawapan, atau kertas bercetak dalam empat versi berbeza susunan." }, { title: "Bank soalan yang teliti", text: "Setiap soalan diluluskan oleh orang kedua sebelum boleh dimasukkan dalam kertas." }, { title: "Kedudukan yang adil", text: "Kedudukan mengikut darjah berdasarkan skor, kemudian ketepatan, dan diluluskan oleh orang kedua sebelum diterbitkan." }, { title: "Sijil yang boleh disemak", text: "Setiap sijil mempunyai kod QR yang membuka halaman awam yang mengesahkan ia tulen." }, { title: "Portal untuk sekolah", text: "Sekolah memuat naik senarai kelas dari Excel, mendaftarkan pelajar dan mencetak slip peperiksaan." }],
+    stepsTitle: "Bagaimana perkongsian bermula",
+    steps: [{ title: "Hantar pertanyaan", text: "Beritahu kami siapa anda dan di mana anda bekerja, melalui borang di bawah." }, { title: "Panggilan perkenalan", text: "Kami bincangkan rancangan anda, pelajar anda dan pertandingan yang sesuai untuk mereka." }, { title: "Persetujui butiran", text: "Bersama-sama kami persetujui format, tarikh, yuran dan tanggungjawab secara bertulis." }, { title: "Pelancaran", text: "Kami sediakan sekolah anda di platform dan menyokong anda sepanjang hari peperiksaan pertama." }],
+    formTitle: "Ceritakan tentang organisasi anda",
+    formIntro: "Kami membaca setiap pertanyaan dan membalas melalui e-mel. Anda boleh menulis dalam bahasa anda sendiri.",
+    form: {
+      name: "Nama anda",
+      organisation: "Organisasi",
+      country: "Negara",
+      type: "Saya berminat dengan",
+      types: {"country": "Wakil negara", "schools": "Sekolah di luar negara", "organisations": "Organisasi pendidikan", "sponsors": "Tajaan", "other": "Lain-lain"},
+      email: "E-mel",
+      phone: "Telefon atau WhatsApp (pilihan)",
+      website: "Laman web (pilihan)",
+      message: "Bagaimana anda ingin bekerjasama dengan kami?",
+      privacy: "Kami menggunakan butiran anda hanya untuk membalas pertanyaan ini. Lihat",
+      privacyLink: "dasar privasi kami",
+      send: "Hantar pertanyaan",
+      sending: "Menghantar…",
+      sentTitle: "Terima kasih atas minat anda",
+      sent: "Pasukan kami akan membalas ke alamat e-mel yang anda berikan.",
+    },
+    faqTitle: "Soalan daripada rakan kongsi",
+    faqs: [{ q: "Bolehkah pelajar di luar Pakistan menyertai sekarang?", a: "Boleh. Sekolah dan ibu bapa di mana-mana boleh mendaftar untuk pertandingan dalam talian, dan pelajar menjawabnya di komputer riba, komputer meja atau tablet." }, { q: "Dalam bahasa apakah peperiksaan diadakan?", a: "Skrin peperiksaan berfungsi dalam lapan bahasa. Bahasa soalan dipersetujui bagi setiap pertandingan." }, { q: "Bagaimana yuran dan bayaran diuruskan?", a: "Yuran, mata wang dan kaedah bayaran dipersetujui dengan setiap rakan kongsi. Pembayaran dalam talian di platform sedang disediakan." }, { q: "Adakah rakan kongsi memerlukan teknologi sendiri?", a: "Tidak. Rakan kongsi dan sekolah mereka menggunakan platform EEA dalam pelayar web." }],
+  },
+
   register: {
     eyebrow: "Daftar",
     title: "Pilih cara anda mahu menyertai",
@@ -482,6 +529,11 @@ const ms: Dictionary = {
   },
 
   messages: {
+    "Enter your organisation's name.": "Masukkan nama organisasi anda.",
+    "Enter your country.": "Masukkan negara anda.",
+    "Choose a type of partnership.": "Pilih jenis perkongsian.",
+    "Enter a valid website address.": "Masukkan alamat laman web yang sah.",
+    "Tell us a little more (at least 20 characters).": "Ceritakan sedikit lagi (sekurang-kurangnya 20 aksara).",
     "Please check the highlighted fields.": "Sila semak ruangan yang ditandakan.",
     "Please try again.": "Sila cuba lagi.",
     "Please confirm to continue.": "Sila sahkan untuk meneruskan.",

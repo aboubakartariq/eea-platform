@@ -22,6 +22,7 @@ const en = {
     parentSignup: { title: "Create a parent account", description: "Register your child for EEA competitions and follow their results." },
     privacy: { title: "Privacy and child safety" },
     terms: { title: "Terms of participation" },
+    partners: { title: "International partnerships", description: "Bring EEA olympiads to students in your country. We work with country representatives, schools abroad, education organisations and sponsors." },
     refunds: { title: "Refund policy" },
   },
 
@@ -64,6 +65,8 @@ const en = {
     news: "News",
     about: "About",
     contact: "Contact",
+    partners: "Partner with us",
+    partnersHint: "Bring EEA to your country",
   },
 
   footer: {
@@ -84,6 +87,7 @@ const en = {
     refunds: "Refund policy",
     verify: "Verify a certificate",
     rights: "All rights reserved.",
+    partners: "International partnerships",
   },
 
   home: {
@@ -362,6 +366,49 @@ const en = {
     },
   },
 
+  partners: {
+    eyebrow: "International partnerships",
+    title: "Bring EEA olympiads to your country.",
+    intro: "We are looking for partners who believe every student deserves a fair chance to compete. Our platform already works in eight languages, online and on paper.",
+    cta: "Become a partner",
+    ctaSecondary: "See how it works",
+    ringLabel: "The word “Olympiad” in the eight languages our platform speaks",
+    typesTitle: "Four ways to partner with us",
+    typesIntro: "Choose the one that fits you, or tell us about another idea.",
+    types: [
+      { key: "country", title: "Country representative", text: "Run EEA olympiads in your country: invite schools, organise exam days and present the awards.", points: ["A launch plan agreed with EEA", "Schools register on the EEA platform", "Certificates anyone can verify online"] },
+      { key: "schools", title: "Schools abroad", text: "Enter your students directly. They sit the olympiads online, at school or at home.", points: ["Register whole classes from Excel", "Online exams on a laptop, desktop or tablet", "A rank and certificate for every student"] },
+      { key: "organisations", title: "Education organisations", text: "Co-host a competition, endorse one, or help set questions in your subject.", points: ["Joint competitions under both names", "Every question approved by two people", "Shared results and reports"] },
+      { key: "sponsors", title: "Sponsors", text: "Fund medals, prizes or an event, and stand with students who work hard.", points: ["Your name on prizes, as agreed", "Recognition at award events", "Reach families and schools that value learning"] },
+    ],
+    platformTitle: "What our platform already does",
+    platformIntro: "Partners use the same system our schools use today.",
+    platform: [{ title: "Eight languages", text: "The website, portals and exam screen work in English, Arabic, Malay, Turkish, Japanese, Dutch, French and Russian." }, { title: "Online and paper exams", text: "Timed online exams that save every answer, or printed papers in four shuffled versions." }, { title: "A careful question bank", text: "Every question is approved by a second person before it can appear in a paper." }, { title: "Fair ranks", text: "Ranked by grade on score, then accuracy, and approved by a second person before publishing." }, { title: "Certificates anyone can check", text: "Each certificate has a QR code that opens a public page confirming it is genuine." }, { title: "A portal for schools", text: "Schools upload class lists from Excel, register students and print admit cards." }],
+    stepsTitle: "How a partnership starts",
+    steps: [{ title: "Send an enquiry", text: "Tell us who you are and where you work, using the form below." }, { title: "Introductory call", text: "We talk through your plans, your students and the competitions that suit them." }, { title: "Agree the details", text: "Together we agree the format, dates, fees and responsibilities in writing." }, { title: "Launch", text: "We set up your schools on the platform and support you through the first exam day." }],
+    formTitle: "Tell us about your organisation",
+    formIntro: "We read every enquiry and reply by email. You can write in your own language.",
+    form: {
+      name: "Your name",
+      organisation: "Organisation",
+      country: "Country",
+      type: "I'm interested in",
+      types: {"country": "Country representative", "schools": "Schools abroad", "organisations": "Education organisation", "sponsors": "Sponsorship", "other": "Something else"},
+      email: "Email",
+      phone: "Phone or WhatsApp (optional)",
+      website: "Website (optional)",
+      message: "How would you like to work with us?",
+      privacy: "We use your details only to reply to this enquiry. See our",
+      privacyLink: "privacy policy",
+      send: "Send enquiry",
+      sending: "Sending…",
+      sentTitle: "Thank you for your interest",
+      sent: "Our team will reply to the email address you gave us.",
+    },
+    faqTitle: "Questions partners ask",
+    faqs: [{ q: "Can students outside Pakistan take part today?", a: "Yes. Schools and parents anywhere can register for online competitions, and students sit them on a laptop, desktop or tablet." }, { q: "Which languages are the exams in?", a: "The exam screen works in eight languages. The language of the questions is agreed for each competition." }, { q: "How are fees and payments handled?", a: "Fees, currency and payment methods are agreed with each partner. Online payment on the platform is being set up." }, { q: "Do partners need their own technology?", a: "No. Partners and their schools use the EEA platform in a web browser." }],
+  },
+
   register: {
     eyebrow: "Register",
     title: "Choose how you want to take part",
@@ -487,6 +534,11 @@ const en = {
 
   /** Server messages, keyed by their English text. */
   messages: {
+    "Enter your organisation's name.": "Enter your organisation's name.",
+    "Enter your country.": "Enter your country.",
+    "Choose a type of partnership.": "Choose a type of partnership.",
+    "Enter a valid website address.": "Enter a valid website address.",
+    "Tell us a little more (at least 20 characters).": "Tell us a little more (at least 20 characters).",
     "Please check the highlighted fields.": "Please check the highlighted fields.",
     "Please try again.": "Please try again.",
     "Please confirm to continue.": "Please confirm to continue.",

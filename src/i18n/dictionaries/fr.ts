@@ -20,6 +20,7 @@ const fr: Dictionary = {
     parentSignup: { title: "Créer un compte parent", description: "Inscrivez votre enfant aux concours EEA et suivez ses résultats." },
     privacy: { title: "Confidentialité et protection de l'enfance" },
     terms: { title: "Conditions de participation" },
+    partners: { title: "Partenariats internationaux", description: "Proposez les olympiades EEA aux élèves de votre pays. Nous travaillons avec des représentants nationaux, des écoles à l'étranger, des organisations éducatives et des sponsors." },
     refunds: { title: "Politique de remboursement" },
   },
 
@@ -62,6 +63,8 @@ const fr: Dictionary = {
     news: "Actualités",
     about: "À propos",
     contact: "Contact",
+    partners: "Devenir partenaire",
+    partnersHint: "Proposez EEA dans votre pays",
   },
 
   footer: {
@@ -82,6 +85,7 @@ const fr: Dictionary = {
     refunds: "Politique de remboursement",
     verify: "Vérifier un certificat",
     rights: "Tous droits réservés.",
+    partners: "Partenariats internationaux",
   },
 
   home: {
@@ -360,6 +364,49 @@ const fr: Dictionary = {
     },
   },
 
+  partners: {
+    eyebrow: "Partenariats internationaux",
+    title: "Proposez les olympiades EEA dans votre pays.",
+    intro: "Nous cherchons des partenaires convaincus que chaque élève mérite une vraie chance de concourir. Notre plateforme fonctionne déjà en huit langues, en ligne et sur papier.",
+    cta: "Devenir partenaire",
+    ctaSecondary: "Comment ça marche",
+    ringLabel: "Le mot « Olympiade » dans les huit langues de notre plateforme",
+    typesTitle: "Quatre façons de devenir partenaire",
+    typesIntro: "Choisissez celle qui vous convient, ou proposez-nous une autre idée.",
+    types: [
+      { key: "country", title: "Représentant national", text: "Organisez les olympiades EEA dans votre pays : invitez les écoles, gérez les journées d'épreuve et remettez les récompenses.", points: ["Un plan de lancement établi avec EEA", "Les écoles s'inscrivent sur la plateforme EEA", "Des certificats vérifiables en ligne par tous"] },
+      { key: "schools", title: "Écoles à l'étranger", text: "Inscrivez directement vos élèves. Ils passent les olympiades en ligne, à l'école ou à la maison.", points: ["Inscription de classes entières depuis Excel", "Épreuves en ligne sur ordinateur ou tablette", "Un rang et un certificat pour chaque élève"] },
+      { key: "organisations", title: "Organisations éducatives", text: "Co-organisez un concours, apportez votre soutien, ou aidez à rédiger des questions dans votre domaine.", points: ["Des concours communs sous les deux noms", "Chaque question approuvée par deux personnes", "Résultats et rapports partagés"] },
+      { key: "sponsors", title: "Sponsors", text: "Financez des médailles, des prix ou un événement, et soutenez les élèves qui travaillent dur.", points: ["Votre nom sur les prix, selon l'accord", "Une mention lors des remises de prix", "Touchez des familles et des écoles attachées à l'apprentissage"] },
+    ],
+    platformTitle: "Ce que notre plateforme fait déjà",
+    platformIntro: "Nos partenaires utilisent le même système que nos écoles aujourd'hui.",
+    platform: [{ title: "Huit langues", text: "Le site, les espaces et l'écran d'épreuve fonctionnent en anglais, arabe, malais, turc, japonais, néerlandais, français et russe." }, { title: "Épreuves en ligne et sur papier", text: "Des épreuves en ligne chronométrées qui enregistrent chaque réponse, ou des sujets imprimés en quatre versions mélangées." }, { title: "Une banque de questions rigoureuse", text: "Chaque question est approuvée par une seconde personne avant de pouvoir figurer dans un sujet." }, { title: "Des classements équitables", text: "Classement par niveau selon le score puis la précision, approuvé par une seconde personne avant publication." }, { title: "Des certificats vérifiables par tous", text: "Chaque certificat porte un code QR qui ouvre une page publique confirmant son authenticité." }, { title: "Un espace pour les écoles", text: "Les écoles importent leurs listes de classe depuis Excel, inscrivent leurs élèves et impriment les convocations." }],
+    stepsTitle: "Comment démarre un partenariat",
+    steps: [{ title: "Envoyez une demande", text: "Dites-nous qui vous êtes et où vous travaillez, grâce au formulaire ci-dessous." }, { title: "Premier échange", text: "Nous parlons de vos projets, de vos élèves et des concours qui leur conviennent." }, { title: "Fixer les détails", text: "Ensemble, nous fixons par écrit le format, les dates, les frais et les responsabilités." }, { title: "Lancement", text: "Nous installons vos écoles sur la plateforme et vous accompagnons lors de la première épreuve." }],
+    formTitle: "Parlez-nous de votre organisation",
+    formIntro: "Nous lisons chaque demande et répondons par e-mail. Vous pouvez écrire dans votre langue.",
+    form: {
+      name: "Votre nom",
+      organisation: "Organisation",
+      country: "Pays",
+      type: "Je suis intéressé par",
+      types: {"country": "Représentation nationale", "schools": "Écoles à l'étranger", "organisations": "Organisation éducative", "sponsors": "Parrainage", "other": "Autre chose"},
+      email: "E-mail",
+      phone: "Téléphone ou WhatsApp (facultatif)",
+      website: "Site web (facultatif)",
+      message: "Comment souhaitez-vous travailler avec nous ?",
+      privacy: "Nous utilisons vos coordonnées uniquement pour répondre à cette demande. Consultez notre",
+      privacyLink: "politique de confidentialité",
+      send: "Envoyer la demande",
+      sending: "Envoi…",
+      sentTitle: "Merci de votre intérêt",
+      sent: "Notre équipe vous répondra à l'adresse e-mail indiquée.",
+    },
+    faqTitle: "Questions fréquentes des partenaires",
+    faqs: [{ q: "Les élèves hors du Pakistan peuvent-ils participer dès maintenant ?", a: "Oui. Les écoles et les parents du monde entier peuvent s'inscrire aux concours en ligne, et les élèves composent sur ordinateur ou tablette." }, { q: "En quelles langues sont les épreuves ?", a: "L'écran d'épreuve fonctionne en huit langues. La langue des questions est fixée pour chaque concours." }, { q: "Comment sont gérés les frais et les paiements ?", a: "Les frais, la devise et les moyens de paiement sont convenus avec chaque partenaire. Le paiement en ligne sur la plateforme est en cours de mise en place." }, { q: "Les partenaires ont-ils besoin de leur propre technologie ?", a: "Non. Les partenaires et leurs écoles utilisent la plateforme EEA dans un navigateur web." }],
+  },
+
   register: {
     eyebrow: "Inscription",
     title: "Choisissez comment participer",
@@ -482,6 +529,11 @@ const fr: Dictionary = {
   },
 
   messages: {
+    "Enter your organisation's name.": "Indiquez le nom de votre organisation.",
+    "Enter your country.": "Indiquez votre pays.",
+    "Choose a type of partnership.": "Choisissez un type de partenariat.",
+    "Enter a valid website address.": "Indiquez une adresse de site web valide.",
+    "Tell us a little more (at least 20 characters).": "Dites-nous-en un peu plus (au moins 20 caractères).",
     "Please check the highlighted fields.": "Veuillez vérifier les champs signalés.",
     "Please try again.": "Veuillez réessayer.",
     "Please confirm to continue.": "Veuillez confirmer pour continuer.",

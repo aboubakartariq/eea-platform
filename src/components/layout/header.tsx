@@ -32,6 +32,7 @@ export function Header() {
       children: [
         { label: t.footer.aboutUs, href: href("/about"), description: t.about.valuesTitle },
         { label: t.nav.news, href: href("/news"), description: t.news.title },
+        { label: t.nav.partners, href: href("/partners"), description: t.nav.partnersHint },
         { label: t.nav.contact, href: href("/contact"), description: t.contact.title },
       ],
     },

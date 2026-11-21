@@ -3,7 +3,7 @@ import { getPublishedCompetitions } from "@/lib/competitions";
 import { LOCALES, localePath } from "@/i18n/config";
 import { site } from "@/lib/site";
 
-const pages = ["/", "/about", "/competitions", "/olympiads", "/activities", "/schools", "/students", "/resources", "/results", "/verify", "/news", "/contact", "/register", "/privacy", "/terms", "/refunds"];
+const pages = ["/", "/about", "/competitions", "/olympiads", "/activities", "/schools", "/students", "/resources", "/results", "/verify", "/news", "/partners", "/contact", "/register", "/privacy", "/terms", "/refunds"];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const competitions = await getPublishedCompetitions();

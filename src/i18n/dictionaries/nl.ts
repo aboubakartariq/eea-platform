@@ -20,6 +20,7 @@ const nl: Dictionary = {
     parentSignup: { title: "Ouderaccount aanmaken", description: "Schrijf uw kind in voor EEA-wedstrijden en volg de resultaten." },
     privacy: { title: "Privacy en veiligheid van kinderen" },
     terms: { title: "Deelnamevoorwaarden" },
+    partners: { title: "Internationale samenwerking", description: "Breng de EEA-olympiades naar leerlingen in uw land. We werken met landvertegenwoordigers, scholen in het buitenland, onderwijsorganisaties en sponsors." },
     refunds: { title: "Terugbetalingsbeleid" },
   },
 
@@ -62,6 +63,8 @@ const nl: Dictionary = {
     news: "Nieuws",
     about: "Over ons",
     contact: "Contact",
+    partners: "Word partner",
+    partnersHint: "Breng EEA naar uw land",
   },
 
   footer: {
@@ -82,6 +85,7 @@ const nl: Dictionary = {
     refunds: "Terugbetalingsbeleid",
     verify: "Certificaat controleren",
     rights: "Alle rechten voorbehouden.",
+    partners: "Internationale samenwerking",
   },
 
   home: {
@@ -360,6 +364,49 @@ const nl: Dictionary = {
     },
   },
 
+  partners: {
+    eyebrow: "Internationale samenwerking",
+    title: "Breng de EEA-olympiades naar uw land.",
+    intro: "We zoeken partners die geloven dat elke leerling een eerlijke kans verdient om mee te doen. Ons platform werkt al in acht talen, online en op papier.",
+    cta: "Word partner",
+    ctaSecondary: "Zo werkt het",
+    ringLabel: "Het woord “Olympiade” in de acht talen van ons platform",
+    typesTitle: "Vier manieren om samen te werken",
+    typesIntro: "Kies wat bij u past, of vertel ons over een ander idee.",
+    types: [
+      { key: "country", title: "Landvertegenwoordiger", text: "Organiseer de EEA-olympiades in uw land: nodig scholen uit, regel de examendagen en reik de prijzen uit.", points: ["Een startplan in overleg met EEA", "Scholen schrijven zich in op het EEA-platform", "Certificaten die iedereen online kan controleren"] },
+      { key: "schools", title: "Scholen in het buitenland", text: "Schrijf uw leerlingen direct in. Ze maken de olympiades online, op school of thuis.", points: ["Hele klassen inschrijven vanuit Excel", "Online examens op laptop, desktop of tablet", "Een rang en certificaat voor elke leerling"] },
+      { key: "organisations", title: "Onderwijsorganisaties", text: "Organiseer samen een wedstrijd, steun er een, of help vragen maken in uw vakgebied.", points: ["Gezamenlijke wedstrijden onder beide namen", "Elke vraag goedgekeurd door twee mensen", "Gedeelde resultaten en rapporten"] },
+      { key: "sponsors", title: "Sponsors", text: "Financier medailles, prijzen of een evenement en steun leerlingen die hard werken.", points: ["Uw naam op prijzen, zoals afgesproken", "Vermelding bij prijsuitreikingen", "Bereik gezinnen en scholen die leren belangrijk vinden"] },
+    ],
+    platformTitle: "Wat ons platform al doet",
+    platformIntro: "Partners gebruiken hetzelfde systeem als onze scholen nu.",
+    platform: [{ title: "Acht talen", text: "De website, portalen en het examenscherm werken in het Engels, Arabisch, Maleis, Turks, Japans, Nederlands, Frans en Russisch." }, { title: "Online en op papier", text: "Online examens met tijdslimiet die elk antwoord opslaan, of gedrukte examens in vier versies met een andere volgorde." }, { title: "Een zorgvuldige vragenbank", text: "Elke vraag wordt door een tweede persoon goedgekeurd voordat ze in een examen mag." }, { title: "Eerlijke rangen", text: "Per groep op score en daarna nauwkeurigheid, goedgekeurd door een tweede persoon vóór publicatie." }, { title: "Certificaten die iedereen kan controleren", text: "Elk certificaat heeft een QR-code naar een openbare pagina die bevestigt dat het echt is." }, { title: "Een portaal voor scholen", text: "Scholen uploaden klassenlijsten uit Excel, schrijven leerlingen in en drukken toegangsbewijzen af." }],
+    stepsTitle: "Zo begint een samenwerking",
+    steps: [{ title: "Stuur een aanvraag", text: "Vertel ons wie u bent en waar u werkt, via het formulier hieronder." }, { title: "Kennismakingsgesprek", text: "We bespreken uw plannen, uw leerlingen en de wedstrijden die bij hen passen." }, { title: "Afspraken maken", text: "Samen leggen we vorm, data, kosten en verantwoordelijkheden schriftelijk vast." }, { title: "Start", text: "We zetten uw scholen op het platform en ondersteunen u tijdens de eerste examendag." }],
+    formTitle: "Vertel ons over uw organisatie",
+    formIntro: "We lezen elke aanvraag en antwoorden per e-mail. U mag in uw eigen taal schrijven.",
+    form: {
+      name: "Uw naam",
+      organisation: "Organisatie",
+      country: "Land",
+      type: "Ik heb interesse in",
+      types: {"country": "Landvertegenwoordiging", "schools": "Scholen in het buitenland", "organisations": "Onderwijsorganisatie", "sponsors": "Sponsoring", "other": "Iets anders"},
+      email: "E-mail",
+      phone: "Telefoon of WhatsApp (optioneel)",
+      website: "Website (optioneel)",
+      message: "Hoe wilt u met ons samenwerken?",
+      privacy: "We gebruiken uw gegevens alleen om op deze aanvraag te reageren. Zie ons",
+      privacyLink: "privacybeleid",
+      send: "Aanvraag versturen",
+      sending: "Versturen…",
+      sentTitle: "Bedankt voor uw interesse",
+      sent: "Ons team antwoordt naar het e-mailadres dat u hebt opgegeven.",
+    },
+    faqTitle: "Vragen van partners",
+    faqs: [{ q: "Kunnen leerlingen buiten Pakistan nu al meedoen?", a: "Ja. Scholen en ouders waar ook ter wereld kunnen zich inschrijven voor online wedstrijden, en leerlingen maken ze op een laptop, desktop of tablet." }, { q: "In welke talen zijn de examens?", a: "Het examenscherm werkt in acht talen. De taal van de vragen wordt per wedstrijd afgesproken." }, { q: "Hoe gaan kosten en betalingen?", a: "Kosten, valuta en betaalmethoden worden met elke partner afgesproken. Online betalen op het platform wordt nog ingericht." }, { q: "Hebben partners eigen techniek nodig?", a: "Nee. Partners en hun scholen gebruiken het EEA-platform in een webbrowser." }],
+  },
+
   register: {
     eyebrow: "Aanmelden",
     title: "Kies hoe u wilt meedoen",
@@ -482,6 +529,11 @@ const nl: Dictionary = {
   },
 
   messages: {
+    "Enter your organisation's name.": "Vul de naam van uw organisatie in.",
+    "Enter your country.": "Vul uw land in.",
+    "Choose a type of partnership.": "Kies een soort samenwerking.",
+    "Enter a valid website address.": "Vul een geldig webadres in.",
+    "Tell us a little more (at least 20 characters).": "Vertel ons iets meer (minstens 20 tekens).",
     "Please check the highlighted fields.": "Controleer de gemarkeerde velden.",
     "Please try again.": "Probeer het opnieuw.",
     "Please confirm to continue.": "Bevestig om verder te gaan.",
